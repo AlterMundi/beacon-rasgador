@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+
+# Slicer (proyectos temporales)
+*.gcode
+*.3mf.tmp
